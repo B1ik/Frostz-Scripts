@@ -79,7 +79,7 @@ local function ApplyHighlight(Player)
         end
 
         local H = Instance.new("Highlight")
-        H.FillColor = Color3.fromRGB(137, 207, 240) -- Baby Blue
+        H.FillColor = Color3.fromRGB(0, 140, 255) -- Defined Blue
         H.OutlineColor = Color3.fromRGB(255, 255, 255)
         H.Parent = Character
 
